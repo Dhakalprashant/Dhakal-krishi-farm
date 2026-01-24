@@ -50,10 +50,10 @@ export default function Header() {
       {open && (
         <div className="md:hidden bg-white border-t">
           <nav className="flex flex-col px-6 py-4 gap-4 text-sm font-medium">
-            <a onClick={() => setOpen(false)} href="#home">Home</a>
-            <a onClick={() => setOpen(false)} href="#about">About</a>
-            <a onClick={() => setOpen(false)} href="#products">Products</a>
-            <a onClick={() => setOpen(false)} href="#contact">Contact</a>
+            <a onClick={() => setOpen(false)} href="#Home">Home</a>
+            <a onClick={() => setOpen(false)} href="#About">About</a>
+            <a onClick={() => setOpen(false)} href="#Products">Products</a>
+            <a onClick={() => setOpen(false)} href="#Contact">Contact</a>
           </nav>
         </div>
       )}

@@ -1,4 +1,4 @@
-import homeimg from '../assets/homebg.jpg';
+import homeimg from '../assets/homebg.webp';
 
 export default function Hero() {
   return (
